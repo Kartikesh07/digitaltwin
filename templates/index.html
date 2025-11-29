@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bengaluru Digital Twin</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Bengaluru City Digital Twin</h1>
+        <nav>
+            <ul>
+                <li><a href="/" class="active">Map View</a></li>
+                <li><a href="/simulation">Simulations</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <div id="city-map"></div>
+        <div class="info-panel">
+            <h2>City Information</h2>
+            <div id="selected-area-info">
+                <p>Select an area on the map to view details</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Bengaluru Digital Twin - Simple Simulation Model</p>
+    </footer>
+    
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
